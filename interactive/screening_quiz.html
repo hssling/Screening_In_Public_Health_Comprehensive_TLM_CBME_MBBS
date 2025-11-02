@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Screening Tests Interactive Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .quiz-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .question {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 4px solid #007bff;
+            background-color: #f8f9fa;
+        }
+        .options {
+            margin-left: 20px;
+        }
+        .option {
+            display: block;
+            margin: 5px 0;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .option:hover {
+            background-color: #e9ecef;
+        }
+        .option.selected {
+            background-color: #007bff;
+            color: white;
+        }
+        .option.correct {
+            background-color: #28a745;
+            color: white;
+        }
+        .option.incorrect {
+            background-color: #dc3545;
+            color: white;
+        }
+        .submit-btn {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        .submit-btn:hover {
+            background-color: #0056b3;
+        }
+        .results {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 4px;
+            display: none;
+        }
+        .score {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .explanation {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-radius: 4px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Screening Tests Interactive Quiz</h1>
+        <p>Test your knowledge of screening tests concepts. Select the best answer for each question.</p>
+
+        <div id="quiz">
+            <div class="question" data-correct="1">
+                <h3>1. What is the main difference between screening and diagnosis?</h3>
+                <div class="options">
+                    <div class="option" data-option="0">Screening uses expensive tests while diagnosis uses cheap tests</div>
+                    <div class="option" data-option="1">Screening is applied to asymptomatic individuals while diagnosis is for symptomatic individuals</div>
+                    <div class="option" data-option="2">Screening requires hospitalization while diagnosis is outpatient</div>
+                    <div class="option" data-option="3">Screening is for children only while diagnosis is for adults</div>
+                </div>
+                <div class="explanation">
+                    Correct! Screening is applied to asymptomatic individuals to detect disease early, while diagnosis confirms disease in symptomatic individuals.
+                </div>
+            </div>
+
+            <div class="question" data-correct="2">
+                <h3>2. Which of the following is NOT a Wilson and Jungner criterion for screening?</h3>
+                <div class="options">
+                    <div class="option" data-option="0">The condition should be an important health problem</div>
+                    <div class="option" data-option="1">There should be a suitable test available</div>
+                    <div class="option" data-option="2">The screening should be mandatory for all citizens</div>
+                    <div class="option" data-option="3">Facilities for diagnosis and treatment should be available</div>
+                </div>
+                <div class="explanation">
+                    Correct! Wilson and Jungner criteria do not include mandatory screening. The test should be acceptable to the population, but not mandatory.
+                </div>
+            </div>
+
+            <div class="question" data-correct="0">
+                <h3>3. What does sensitivity measure?</h3>
+                <div class="options">
+                    <div class="option" data-option="0">The proportion of people with disease who test positive</div>
+                    <div class="option" data-option="1">The proportion of people without disease who test negative</div>
+                    <div class="option" data-option="2">The probability that a positive test indicates disease</div>
+                    <div class="option" data-option="3">The probability that a negative test indicates no disease</div>
+                </div>
+                <div class="explanation">
+                    Correct! Sensitivity = True Positives / (True Positives + False Negatives) × 100%
+                </div>
+            </div>
+
+            <div class="question" data-correct="3">
+                <h3>4. Which cancer screening has the strongest evidence of mortality reduction?</h3>
+                <div class="options">
+                    <div class="option" data-option="0">Prostate cancer (PSA testing)</div>
+                    <div class="option" data-option="1">Breast cancer (mammography)</div>
+                    <div class="option" data-option="2">Lung cancer (low-dose CT)</div>
+                    <div class="option" data-option="3">Cervical cancer (Pap smear)</div>
+                </div>
+                <div class="explanation">
+                    Correct! Cervical cancer screening has led to 60-80% reduction in mortality through organized screening programs.
+                </div>
+            </div>
+
+            <div class="question" data-correct="1">
+                <h3>5. What is lead time bias in screening evaluation?</h3>
+                <div class="options">
+                    <div class="option" data-option="0">Screening detects more false positives</div>
+                    <div class="option" data-option="1">Screening appears to prolong survival by detecting disease earlier</div>
+                    <div class="option" data-option="2">Screening misses aggressive tumors</div>
+                    <div class="option" data-option="3">Screening costs more than treatment</div>
+                </div>
+                <div class="explanation">
+                    Correct! Lead time bias creates the illusion of improved survival because screening advances the time of diagnosis, not the time of death.
+                </div>
+            </div>
+
+            <div class="question" data-correct="2">
+                <h3>6. Which statement about predictive values is correct?</h3>
+                <div class="options">
+                    <div class="option" data-option="0">PPV and NPV depend only on test sensitivity and specificity</div>
+                    <div class="option" data-option="1">PPV is always higher than NPV</div>
+                    <div class="option" data-option="2">PPV and NPV depend on disease prevalence</div>
+                    <div class="option" data-option="3">PPV equals sensitivity in all cases</div>
+                </div>
+                <div class="explanation">
+                    Correct! Predictive values depend on both test performance and disease prevalence in the population being tested.
+                </div>
+            </div>
+
+            <div class="question" data-correct="0">
+                <h3>7. What is overdiagnosis in screening?</h3>
+                <div class="options">
+                    <div class="option" data-option="0">Detection of cancers that would never cause symptoms</div>
+                    <div class="option" data-option="1">Failure to detect aggressive cancers</div>
+                    <div class="option" data-option="2">False positive test results</div>
+                    <div class="option" data-option="3">Detection of benign conditions</div>
+                </div>
+                <div class="explanation">
+                    Correct! Overdiagnosis occurs when screening detects indolent tumors that would never become clinically significant, leading to unnecessary treatment.
+                </div>
+            </div>
+
+            <div class="question" data-correct="3">
+                <h3>8. Which screening test type is most suitable for mass population screening?</h3>
+                <div class="options">
+                    <div class="option" data-option="0">MRI scans</div>
+                    <div class="option" data-option="1">Genetic sequencing</div>
+                    <div class="option" data-option="2">Colonoscopy</div>
+                    <div class="option" data-option="3">Blood pressure measurement</div>
+                </div>
+                <div class="explanation">
+                    Correct! Blood pressure measurement is simple, inexpensive, acceptable to populations, and suitable for mass screening of hypertension.
+                </div>
+            </div>
+
+            <div class="question" data-correct="1">
+                <h3>9. What is the main advantage of cluster randomized trials in screening evaluation?</h3>
+                <div class="options">
+                    <div class="option" data-option="0">They are cheaper than individual RCTs</div>
+                    <div class="option" data-option="1">They reduce contamination between intervention and control groups</div>
+                    <div class="option" data-option="2">They require smaller sample sizes</div>
+                    <div class="option" data-option="3">They are easier to blind</div>
+                </div>
+                <div class="explanation">
+                    Correct! Cluster randomization assigns groups (clinics, communities) rather than individuals, reducing contamination and making the design more practical for community-based screening programs.
+                </div>
+            </div>
+
+            <div class="question" data-correct="2">
+                <h3>10. Which emerging technology shows promise for personalized screening?</h3>
+                <div class="options">
+                    <div class="option" data-option="0">Traditional X-rays</div>
+                    <div class="option" data-option="1">Manual blood pressure cuffs</div>
+                    <div class="option" data-option="2">Polygenic risk scores</div>
+                    <div class="option" data-option="3">Paper questionnaires</div>
+                </div>
+                <div class="explanation">
+                    Correct! Polygenic risk scores combine multiple genetic variants to provide personalized risk assessment, enabling more targeted screening approaches.
+                </div>
+            </div>
+        </div>
+
+        <button class="submit-btn" onclick="submitQuiz()">Submit Quiz</button>
+
+        <div class="results" id="results">
+            <div class="score" id="score"></div>
+            <div id="feedback"></div>
+        </div>
+    </div>
+
+    <script>
+        let selectedAnswers = new Array(10).fill(null);
+
+        // Add click handlers to options
+        document.querySelectorAll('.option').forEach(option => {
+            option.addEventListener('click', function() {
+                const questionIndex = Array.from(this.closest('.question').parentNode.children).indexOf(this.closest('.question'));
+                const optionIndex = parseInt(this.dataset.option);
+
+                // Remove previous selection
+                this.closest('.options').querySelectorAll('.option').forEach(opt => {
+                    opt.classList.remove('selected');
+                });
+
+                // Select current option
+                this.classList.add('selected');
+                selectedAnswers[questionIndex] = optionIndex;
+            });
+        });
+
+        function submitQuiz() {
+            let score = 0;
+            const questions = document.querySelectorAll('.question');
+
+            questions.forEach((question, index) => {
+                const correctAnswer = parseInt(question.dataset.correct);
+                const selectedAnswer = selectedAnswers[index];
+                const options = question.querySelectorAll('.option');
+                const explanation = question.querySelector('.explanation');
+
+                // Show explanation
+                explanation.style.display = 'block';
+
+                if (selectedAnswer === correctAnswer) {
+                    score++;
+                    options[selectedAnswer].classList.add('correct');
+                } else if (selectedAnswer !== null) {
+                    options[selectedAnswer].classList.add('incorrect');
+                    options[correctAnswer].classList.add('correct');
+                } else {
+                    // No answer selected
+                    options[correctAnswer].classList.add('correct');
+                }
+            });
+
+            // Show results
+            const resultsDiv = document.getElementById('results');
+            const scoreDiv = document.getElementById('score');
+            const feedbackDiv = document.getElementById('feedback');
+
+            scoreDiv.textContent = `Your score: ${score}/10 (${Math.round(score/10*100)}%)`;
+
+            let feedback = '';
+            if (score >= 9) {
+                feedback = 'Excellent! You have a strong understanding of screening tests.';
+            } else if (score >= 7) {
+                feedback = 'Good job! You understand most screening concepts well.';
+            } else if (score >= 5) {
+                feedback = 'Fair. Review the modules to strengthen your understanding.';
+            } else {
+                feedback = 'You may need to review the screening modules more thoroughly.';
+
+            }
+
+            feedbackDiv.textContent = feedback;
+            resultsDiv.style.display = 'block';
+
+            // Scroll to results
+            resultsDiv.scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>

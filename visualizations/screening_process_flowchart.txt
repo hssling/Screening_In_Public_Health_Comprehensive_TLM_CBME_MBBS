@@ -1,0 +1,46 @@
+SCREENING PROCESS FLOWCHART
+===========================
+
+ASYMPTOMATIC POPULATION
+           |
+           v
+    SCREENING TEST
+           |
+           +-------------------+
+           |                   |
+           v                   v
+    TEST POSITIVE       TEST NEGATIVE
+    (Abnormal)          (Normal)
+           |                   |
+           v                   v
+DIAGNOSTIC WORKUP     RETURN TO ROUTINE
+(Confirmatory Tests)     SCREENING
+           |                   ^
+           v                   |
+    DIAGNOSIS                 |
+           |                   |
+           +-------------------+
+           |
+           v
+     DISEASE PRESENT?
+           |
+           +-------------------+
+           |                   |
+           v                   v
+        YES                 NO
+   (True Positive)     (False Positive)
+           |                   |
+           v                   v
+   EARLY TREATMENT     ANXIETY/ADDITIONAL
+   IMPROVED OUTCOME      TESTING/COST
+
+KEY CONCEPTS:
+- Sensitivity: Ability to detect disease when present
+- Specificity: Ability to rule out disease when absent
+- Positive Predictive Value: Probability of disease given positive test
+- Negative Predictive Value: Probability of no disease given negative test
+
+SCREENING CASCADE:
+1. Mass screening → Selective screening → Case-finding
+2. Simple test → Complex diagnostic evaluation → Treatment
+3. Population level → Individual level → Clinical care

@@ -1,0 +1,65 @@
+SCREENING PROCESS DIAGRAM
+========================
+
+[PNG Visual Asset - Convert this ASCII art to professional diagram]
+
+┌─────────────────┐
+│  ASYMPTOMATIC   │
+│   POPULATION    │
+└─────────┬───────┘
+          │
+          ▼
+┌─────────────────┐
+│ SCREENING TEST  │
+│   (Simple)      │
+└─────────┬───────┘
+          │
+     ┌────▼────┐
+     │         │
+     ▼         ▼
+┌─────────┐ ┌─────────┐
+│ POSITIVE │ │ NEGATIVE │
+│ RESULTS  │ │ RESULTS  │
+│ (Abnormal)│ │ (Normal) │
+└────┬────┘ └────┬────┘
+     │           │
+     ▼           ▼
+┌─────────┐ ┌─────────┐
+│DIAGNOSTIC│ │ROUTINE  │
+│WORKUP    │ │SCREENING│
+│(Complex) │ │(Repeat) │
+└────┬────┘ └─────────┘
+     │
+     ▼
+┌─────────────────┐
+│ DISEASE STATUS  │
+│ CONFIRMED       │
+└─────────┬───────┘
+          │
+     ┌────▼────┐
+     │         │
+     ▼         ▼
+┌─────────┐ ┌─────────┐
+│  TRUE    │ │  FALSE  │
+│ POSITIVE │ │ POSITIVE│
+│ (Disease │ │ (No     │
+│ Present) │ │ Disease)│
+└────┬────┘ └────┬────┘
+     │           │
+     ▼           ▼
+┌─────────┐ ┌─────────┐
+│ EARLY    │ │ ANXIETY │
+│ TREATMENT│ │ / ADDL  │
+│ IMPROVED │ │ TESTING │
+│ OUTCOME  │ │ / COST  │
+└─────────┘ └─────────┘
+
+KEY METRICS:
+• Sensitivity = TP/(TP+FN)
+• Specificity = TN/(FP+TN)
+• PPV = TP/(TP+FP)
+• NPV = TN/(FN+TN)
+
+LEGEND:
+TP = True Positive    FP = False Positive
+FN = False Negative   TN = True Negative

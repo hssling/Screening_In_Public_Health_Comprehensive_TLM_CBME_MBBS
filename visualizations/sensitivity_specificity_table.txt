@@ -1,0 +1,84 @@
+SENSITIVITY AND SPECIFICITY CONCEPTS
+====================================
+
+DISEASE STATUS vs TEST RESULT MATRIX
+====================================
+
+                    DISEASE PRESENT              DISEASE ABSENT
+TEST RESULT    True Positive (TP)           False Positive (FP)
+POSITIVE       Correctly identified         Incorrectly identified
+              as having disease            as having disease
+
+TEST RESULT    False Negative (FN)          True Negative (TN)
+NEGATIVE      Incorrectly identified        Correctly identified
+              as not having disease         as not having disease
+
+CALCULATIONS:
+=============
+
+Sensitivity = TP / (TP + FN) × 100%
+- Proportion of diseased individuals correctly identified by test
+- High sensitivity = Few false negatives = Good for ruling out disease
+
+Specificity = TN / (FP + TN) × 100%
+- Proportion of non-diseased individuals correctly identified by test
+- High specificity = Few false positives = Good for confirming disease
+
+Positive Predictive Value = TP / (TP + FP) × 100%
+- Probability that a positive test result indicates disease
+- Depends on disease prevalence
+
+Negative Predictive Value = TN / (FN + TN) × 100%
+- Probability that a negative test result indicates no disease
+- Depends on disease prevalence
+
+ROC CURVE CONCEPT:
+==================
+
+Sensitivity (True Positive Rate)
+^
+|     .  (High sensitivity, low specificity)
+|    .
+|   .   <- Optimal balance point
+|  .
+| .     (Low sensitivity, high specificity)
++-----------------> 1 - Specificity (False Positive Rate)
+
+AREA UNDER CURVE (AUC):
+- 1.0 = Perfect test
+- 0.5 = Random guessing
+- >0.8 = Good test
+- >0.9 = Excellent test
+
+CLINICAL TRADE-OFFS:
+===================
+
+HIGH SENSITIVITY TESTS:
+- Minimize false negatives
+- Preferred when missing disease is serious
+- Examples: HIV screening, cancer screening
+- Trade-off: More false positives
+
+HIGH SPECIFICITY TESTS:
+- Minimize false positives
+- Preferred when false positives are problematic
+- Examples: Confirmatory tests, expensive treatments
+- Trade-off: More false negatives
+
+PREVALENCE EFFECT:
+==================
+
+Low Prevalence (e.g., 1%):
+- PPV is low even with excellent sensitivity/specificity
+- Many false positives relative to true positives
+
+High Prevalence (e.g., 50%):
+- PPV approaches sensitivity
+- Better positive predictive value
+
+Example Calculation:
+Disease prevalence = 10%
+Test: Sensitivity 95%, Specificity 95%
+
+PPV = 95% / (95% + 5%) = 95% / 100% = 95%
+NPV = 95% / (5% + 95%) = 95% / 100% = 95%

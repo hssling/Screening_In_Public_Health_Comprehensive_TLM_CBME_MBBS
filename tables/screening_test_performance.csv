@@ -1,0 +1,11 @@
+Test Type,Sensitivity,Specificity,PPV (1% prevalence),PPV (10% prevalence),PPV (50% prevalence),Clinical Use
+Mammography (Breast Cancer),85%,90%,7.7%,45%,85%,Population screening
+Pap Smear (Cervical Cancer),78%,92%,13.2%,59%,88%,Population screening
+FOBT/FIT (Colorectal Cancer),72%,94%,11.1%,56%,87%,Population screening
+PSA Test (Prostate Cancer),65%,85%,2.4%,19%,65%,Selective screening
+LDCT (Lung Cancer),88%,92%,6.5%,41%,84%,High-risk screening
+Blood Pressure,95%,85%,15%,60%,85%,Universal screening
+Fasting Glucose,85%,90%,8.1%,47%,85%,Targeted screening
+Cholesterol,80%,85%,4.3%,30%,73%,Risk-based screening
+HIV Antibody,99%,98%,33%,76%,95%,High-risk populations
+Tuberculin Test,75%,95%,4.8%,33%,79%,Contact tracing

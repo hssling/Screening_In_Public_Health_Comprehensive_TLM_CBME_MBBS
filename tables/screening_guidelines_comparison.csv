@@ -1,0 +1,10 @@
+Cancer Type,USPSTF Grade,ACS Recommendation,Target Age,Interval,Evidence Level
+Breast Cancer,B,Annual mammography,50-74,1 year,Strong RCT evidence
+Cervical Cancer,A,Cotesting every 5 years or Pap every 3 years,21-65,3-5 years,Strong RCT evidence
+Colorectal Cancer,A,Colonoscopy every 10y, FIT annually, or others,45-75,1-10 years,Strong RCT evidence
+Lung Cancer,B,Annual LDCT,55-80 (30+ pack-years),1 year,NLST RCT evidence
+Prostate Cancer,C,Shared decision-making,55-69,Individual,PLCO/ERSPC trials
+Endometrial Cancer,D,No routine screening,N/A,N/A,Insufficient evidence
+Ovarian Cancer,D,No routine screening,N/A,N/A,Insufficient evidence
+Pancreatic Cancer,D,No routine screening,N/A,N/A,Insufficient evidence
+Thyroid Cancer,D,No routine screening,N/A,N/A,Overdiagnosis concern
